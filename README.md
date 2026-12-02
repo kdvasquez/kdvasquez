@@ -2,7 +2,7 @@
 I'm currently:
 - A Software Developer Associate at <img src="https://www.google.com/s2/favicons?domain=digitalnest.org&sz=64" height="16" alt="Digital NEST" /> **[Digital NEST](https://digitalnest.org/)**
 - A recent <img src="https://www.google.com/s2/favicons?domain=usc.edu&sz=64" height="16" alt="USC" /> **[USC](https://usc.edu/)** CECS graduate interested in where tech meets education, and growing into Cloud & AI
-- ☁️ An AWS Certified Cloud Practitioner & AI Practitioner
+- An ☁️ AWS Certified Cloud Practitioner & AI Practitioner
 - Substitute teaching elementary school students on the side
 
 I've also previously:
