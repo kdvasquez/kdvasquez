@@ -1,11 +1,12 @@
 ## Hello, I'm Karla! 👋 
 I'm currently:
 - A Software Developer Associate at <img src="https://www.google.com/s2/favicons?domain=digitalnest.org&sz=64" height="16" alt="Digital NEST" /> **[Digital NEST](https://digitalnest.org/)**
-- A recent <img src="https://www.google.com/s2/favicons?domain=usc.edu&sz=64" height="16" alt="USC" /> **[USC](https://usc.edu/)** CECS graduate interested in the intersection of tech & education and exploring the world of Cloud & AI
+- A recent <img src="https://www.google.com/s2/favicons?domain=usc.edu&sz=64" height="16" alt="USC" /> **[USC](https://usc.edu/)** CECS graduate interested in where tech meets education, and growing into Cloud & AI
+- ☁️ An AWS Certified Cloud Practitioner & AI Practitioner
 - Substitute teaching elementary school students on the side
 
 I've also previously:
-- Interned at <img src="https://www.google.com/s2/favicons?domain=platia.app&sz=64" height="16" alt="Platia" /> **[Platia](https://platia.app/)** on their Platia Pay and Office Web team
+- Interned at <img src="https://www.google.com/s2/favicons?domain=platia.app&sz=64" height="16" alt="Platia" /> **[Platia](https://platia.app/)**, a fintech startup serving rural Latin America, on the Platia Pay and Office Web teams
 - Tutored elementary school students in math and ELA through <img src="https://www.google.com/s2/favicons?domain=heytutor.com&sz=64" height="16" alt="HeyTutor" /> **[HeyTutor](https://heytutor.com/)**
 - Developed a [church website](https://iddpmisoledad.netlify.app/) integrating Facebook livestreams, Google Calendar, and Netlify Forms
 - Co-authored an accepted research abstract for <img src="https://www.google.com/s2/favicons?domain=experienceifore.org&sz=64" height="16" alt="iFORE" /> **[iFORE 2023](https://www.experienceifore.org/ifore23-recap)**
