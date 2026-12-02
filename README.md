@@ -9,7 +9,7 @@ I've also previously:
 - Interned at <img src="https://www.google.com/s2/favicons?domain=platia.app&sz=64" height="16" alt="Platia" /> **[Platia](https://platia.app/)**, a fintech startup serving rural Latin America, on the Platia Pay and Office Web teams
 - Tutored elementary school students in math and ELA through <img src="https://www.google.com/s2/favicons?domain=heytutor.com&sz=64" height="16" alt="HeyTutor" /> **[HeyTutor](https://heytutor.com/)**
 - Developed a [church website](https://iddpmisoledad.netlify.app/) integrating Facebook livestreams, Google Calendar, and Netlify Forms
-- Co-authored an accepted research abstract for <img src="https://www.google.com/s2/favicons?domain=experienceifore.org&sz=64" height="16" alt="iFORE" /> **[iFORE 2023](https://www.experienceifore.org/ifore23-recap)**
+- Co-authored an accepted research abstract for <img src="https://www.google.com/s2/favicons?domain=experienceifore.org&sz=64" height="16" alt="IFoRE" /> **[iFORE 2023](https://www.experienceifore.org/ifore23-recap)**
 
 <p align="center">
   📮 Feel free to reach out @ <a href="https://kdvasquez.github.io/">kdvasquez.github.io</a> 
